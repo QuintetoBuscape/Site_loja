@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Mel, cucas e salgados artesanais da Quinteto Buscapé. Faça seu pedido pelo WhatsApp.">
+
+<title>Quinteto Buscapé</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🐝 Quinteto Buscapé 🍯</h1>
+
+<p>Sabor caseiro, qualidade que conquista!</p>
+
+<a class="botao" href="https://wa.me/5551997251677">
+📲 Pedir pelo WhatsApp
+</a>
+
+<div class="flores">
+🌻🌼🌷
+</div>
+
+<div class="flores-direita">
+🌷🌼🌻
+</div>
+
+<div class="mel-escorrendo"></div>
+
+</header>
+
+
+<nav>
+
+<a href="#horario">🕒 Horário</a>
+
+<a href="#mel">🍯 Mel</a>
+
+<a href="#cucas">🥧 Cucas</a>
+
+<a href="#salgados">🥟 Salgados</a>
+
+<a href="#carrinho">🛒 Carrinho</a>
+
+</nav>
+
+
+<!-- HORÁRIO -->
+
+<section id="horario" class="card">
+
+<h2>🕒 Horário de Atendimento</h2>
+
+<p>📅 Segunda a sábado</p>
+
+<p>⏰ Das 8:00 às 20:00</p>
+
+<p>📲 Pedidos pelo WhatsApp</p>
+
+</section>
+
+
+<!-- MEL -->
+
+<section id="mel" class="card">
+
+<h2>🍯 Mel</h2>
+
+<div class="produto">
+
+<div>
+
+<h3>🍯 Mel Puro 270g</h3>
+
+<p>Mel artesanal puro.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 12,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Mel Puro 270g',12)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CUCAS -->
+
+<section id="cucas" class="card">
+
+<h2>🥧 Cucas Artesanais</h2>
+
+<div class="produto">
+
+<div>
+<h3>🍫 Cuca Chocolate</h3>
+<p>Receita caseira.</p>
+</div>
+
+<div>
+<strong>R$ 25,00</strong>
+<br><br>
+
+<button onclick="adicionar('Cuca Chocolate',25)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+<div class="produto">
+
+<div>
+
+<h3>🥥 Cuca Coco</h3>
+
+<p>Receita tradicional.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 25,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Cuca Coco',25)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🍌 Cuca Banana</h3>
+
+<p>Bananas frescas.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 25,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Cuca Banana',25)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🍫🥥 Cuca Prestígio</h3>
+
+<p>Chocolate e coco.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 25,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Cuca Prestígio',25)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🍓 Cuca Goiabada</h3>
+
+<p>Goiabada cremosa.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 25,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Cuca Goiabada',25)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- SALGADOS -->
+
+
+<section id="salgados" class="card">
+
+<h2>🥟 Salgados</h2>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🥟 Coxinha</h3>
+
+<p>Frango temperado.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 5,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Coxinha',5)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+
+<div class="produto">
+
+<div>
+
+<h3>🥟 Risoles</h3>
+
+<p>Massa crocante.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 8,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Risoles',8)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🥧 Empada</h3>
+
+<p>Recheio especial.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 8,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Empada',8)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+<div class="produto">
+
+<div>
+
+<h3>🧀 Pão de Queijo</h3>
+
+<p>Quentinho e macio.</p>
+
+</div>
+
+<div>
+
+<strong>R$ 5,00</strong>
+
+<br><br>
+
+<button onclick="adicionar('Pão de Queijo',5)">
+🛒 Adicionar
+</button>
+
+</div>
+
+</div>
+
+
+</section>
+<!-- CARRINHO -->
+
+<section id="carrinho" class="card">
+
+<h2>🛒 Seu Pedido</h2>
+
+<div id="carrinhoLista">
+
+<p style="text-align:center;color:#777;">
+Seu carrinho está vazio.
+</p>
+
+</div>
+
+
+<h3 id="total" style="margin-top:20px;">
+Total: R$ 0,00
+</h3>
+
+
+<button class="botao" onclick="finalizarPedido()">
+
+📲 Enviar Pedido pelo WhatsApp
+
+</button>
+
+
+</section>
+
+
+
+<footer>
+
+<h2>🐝 Quinteto Buscapé 🍯</h2>
+
+<p>
+Produtos artesanais feitos com carinho.
+</p>
+
+<br>
+
+<p>
+📱 WhatsApp: (51) 99725-1677
+</p>
+
+<p style="margin-top:10px;">
+© 2026 Quinteto Buscapé
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
